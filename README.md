@@ -11,3 +11,4 @@
 
 ## ゲームリンク
 ここから遊べるよ！
+https://kitao.dev/pyxel/launcher/?run=1qaz2wsx3edc2wsx1qaz%2Fpyxel-my-game%2Fmain%2Fb&gamepad=enabled
